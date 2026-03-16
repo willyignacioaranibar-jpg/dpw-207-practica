@@ -1,0 +1,19 @@
+.fade-in {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.exercise-box {
+    transition: all 0.3s ease;
+    border: 2px dashed #ddd;
+}
+
+.exercise-box:hover {
+    transform: translateY(-5px);
+    border-color: #0d6efd;
+    background-color: #f0f7ff;
+}
